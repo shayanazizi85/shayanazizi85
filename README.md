@@ -30,3 +30,12 @@ I build and maintain custom web applications and e-commerce websites. My primary
 ## Connect
 
 I’m open to remote freelance web development, e-commerce projects and website maintenance. [Find me on LinkedIn](https://www.linkedin.com/in/shayan-azizi-b53a9a3a1/).
+
+## Education & course certificates
+
+- Computer Engineering, Islamic Azad University, Ardabil Branch — 2025–present.
+- Harvard University CS50 — [Introduction to Programming with Python](https://cs50.harvard.edu/certificates/24e82fb3-734c-4f21-845f-fc4c9674e685), 2025.
+- Harvard University CS50 — [Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/certificates/4bf43730-23f3-49f1-a78e-2a304dd38348), 2026.
+- FaraDars — [Programming Fundamentals](https://faradars.org/verify/9AC028EE), December 2025.
+- FaraDars — [C++ Programming Fundamentals](https://faradars.org/verify/4BF78A01), December 2025.
+- FaraDars — [HTML Fundamentals for Web Design](https://faradars.org/verify/65B60341), December 2025.
